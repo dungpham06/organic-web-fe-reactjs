@@ -1,0 +1,75 @@
+.Register_Container {
+  width: 100%;
+  // padding: 50px 10px;
+}
+.Register-From {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  span {
+    font-size: 14px;
+    font-weight: 400;
+  }
+  input#register {
+    height: 35px;
+    border-radius: 4px;
+    border: 1px solid gainsboro;
+    padding: 10px;
+    &:focus {
+      background-color: white; /* Màu nền khi ô input được chọn */
+      outline: none; /* Xóa viền mặc định khi focus */
+      border: 1px solid #d8d6d6;
+    }
+  }
+  .EyesPassword {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    top: 120px;
+    margin-top: 7px;
+  }
+  .checkbox-Login {
+    display: flex;
+    gap: 10px;
+  }
+  button {
+    height: 35px;
+    background-color: rgb(2, 70, 66);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 17px;
+    font-weight: 300;
+    transition: 0.5s ease;
+    &:hover {
+      background-color: #04aa6d;
+      border: none;
+    }
+  }
+  .lable-register {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    span {
+      font-size: 16px;
+    }
+    ul {
+      list-style-type: none;
+
+      i {
+        margin-right: 5px;
+      }
+
+      li a {
+        font-size: 16px;
+        margin-top: 5px;
+        color: #555555;
+      }
+    }
+  }
+}

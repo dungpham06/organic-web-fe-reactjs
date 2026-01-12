@@ -1,0 +1,126 @@
+// Brands
+.Brands {
+  margin-top: 20px;
+  background-image: url("../../Assets/images/banner_4.jpeg");
+
+  display: flex;
+  flex-direction: column;
+  padding: 60px 15px 40px;
+}
+.title_Brands {
+  text-align: center;
+  margin-bottom: 20px;
+  //   padding: 40px 0 20px 0;
+
+  .headline_newPost {
+    margin-top: 20px;
+  }
+  h2 {
+    margin-top: 50px;
+    font-size: 24px;
+    margin: 0 0 10px;
+    font-family: "Dosis";
+    text-transform: uppercase;
+  }
+}
+.menuItems_Brands {
+  width: 100%;
+
+  .item {
+    display: flex;
+    flex-wrap: wrap;
+
+    .item_Container {
+      width: calc(100% / 5);
+      overflow: hidden;
+      flex-direction: column;
+
+      h4 {
+        font-size: 20px;
+        font-family: "Dosis";
+      }
+
+      span {
+        font-size: 16px;
+        font-family: "sans-serif";
+        color: #555555;
+        width: 334px;
+      }
+    }
+  }
+}
+
+// menu_sublist
+.Container_List {
+  margin-top: 55px;
+  border-bottom: 1px solid #ebebeb;
+  padding: 0 15px 50px 15px;
+
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  h2 {
+    font-size: 18px;
+    color: #222222;
+    font-family: "Dosis";
+    margin-bottom: 15px;
+    text-transform: uppercase;
+  }
+
+  .list1 li a {
+    line-height: 1.5;
+    color: #555555;
+    font-family: "Dosis";
+    font-size: 16px;
+  }
+
+  .Cotainer {
+    display: flex;
+    justify-content: space-between;
+
+    .menu li i {
+      font-size: 15px;
+      color: #555555;
+      padding: 0 7px 0 0;
+    }
+  }
+}
+
+.Container_Paypal {
+  padding: 40px 15px;
+  border-bottom: 1px solid #d6d8d8;
+
+  .Payments {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+
+    h2 {
+      font-size: 20px;
+      font-family: "Dosis";
+      text-transform: uppercase;
+      color: #555555;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .icon i {
+      margin-left: 10px;
+      font-size: 22px;
+      border: 1px solid #d8d6d6;
+      padding: 5px;
+      border-radius: 5px;
+    }
+  }
+}
+
+.coppyright {
+  padding: 25px 15px 25px 15px;
+  font-family: "Dosis";
+  font-size: 18px;
+  text-align: center;
+}

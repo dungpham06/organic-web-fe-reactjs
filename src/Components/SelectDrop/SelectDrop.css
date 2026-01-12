@@ -1,0 +1,38 @@
+.SelectDrop{
+    width: 130%;
+    height: auto;
+    background: #f7f7f7;
+    position: absolute;
+    top: 38px;
+    left: -10px;
+    z-index: 100;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 20%);
+    border: 1px solid rgb(223, 219, 219);
+}
+.SelectDrop .searchResult{
+    width: 100%;
+    margin: 0px;
+    padding: 10px 0;
+    max-height: 300px;
+    overflow-y: scroll;
+}
+.SelectDrop .searchResult li{
+    list-style: none;
+    display: flex;
+    padding: 10px 10px;
+   
+}
+.openSelect {
+ cursor: pointer;
+ user-select: none;
+ transition: all 0.4s ease;
+}
+
+
+.iconSearch i{
+    font-size: 20px;
+}
+.SelectDrop .searchResult li:hover{
+    background: #3bb77e;
+    cursor: pointer;
+}

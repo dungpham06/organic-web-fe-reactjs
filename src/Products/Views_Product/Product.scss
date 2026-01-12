@@ -1,0 +1,846 @@
+.Container_Banner {
+  display: flex;
+  margin-top: 40px;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+
+  /*CSS products_left*/
+  .Container_Banner_Left {
+    // border: 1px solid black;
+    width: 20vw;
+
+    // Start CSS Banner_1
+    .Banner_1 {
+      position: relative;
+      margin-bottom: 20px;
+
+      img {
+        display: block;
+        width: 384px;
+        height: 448px;
+      }
+      .Content_Banner_1 {
+        position: absolute;
+        top: 55px;
+        // left: 50px;
+
+        .Content_Inner {
+          font-size: 32px;
+          width: 295px;
+          height: 105px;
+          font-weight: 500;
+          color: #111111;
+          margin-bottom: 20px;
+          font-family: "Dosis", Sans-serif;
+          line-height: 1.2;
+          margin-left: -50px;
+
+          p {
+            font-size: 20px;
+            font-family: "Dosis", "sans-serif";
+            margin-top: 20px;
+            color: black;
+            // font-weight: bold;
+          }
+        }
+      }
+    }
+    // End
+
+    // Start CSS Banne_2
+    .Banner_2 {
+      position: relative;
+
+      h2 {
+        font-family: "Dosis";
+        font-size: 20px;
+        margin-bottom: 20px;
+        margin-left: -250px;
+      }
+
+      img {
+        display: block;
+        width: 380px;
+        height: 404px;
+        border: 2px solid #f69946;
+        border-radius: 5px;
+      }
+      .Content_Banner_2 {
+        position: absolute;
+        top: 55px;
+        left: 50px;
+
+        .Content_Inner_2 {
+          font-size: 16px;
+          color: #111111;
+          font-family: "Dosis", "sans-serif";
+          line-height: 1.2;
+          top: 320px;
+          position: absolute;
+          width: 179px;
+          left: 50px;
+          text-align: center;
+        }
+      }
+    }
+    // End
+
+    // Start CSS Banner_3
+    .Banner_3 {
+      position: relative;
+      margin-top: 30px;
+
+      img {
+        display: block;
+        width: 384px;
+        height: 414px;
+      }
+      .Content_Banner_3 {
+        position: absolute;
+        top: 55px;
+        // left: 50px;
+
+        .Content_Inner_3 {
+          font-size: 28px;
+          width: 295px;
+          height: 135px;
+          font-weight: 500;
+          color: #111111;
+          margin-bottom: 20px;
+          font-family: "Dosis", Sans-serif;
+          line-height: 1.2;
+          text-transform: uppercase;
+          margin-left: -50px;
+          // position: relative;
+
+          button {
+            position: absolute;
+            top: 125px;
+            left: 5px;
+            font-size: 18px;
+            font-family: "Dosis", "sans-serif";
+            margin-top: 20px;
+            color: white;
+            margin: 0;
+            padding: 5px 20px;
+            width: 162px;
+            height: 40px;
+            border-radius: 50px;
+            background-color: #96b416;
+            border: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            i {
+              margin-left: 5px;
+              width: 20px;
+              height: 20px;
+              border: 1px solid black;
+              text-align: center;
+              background-color: white;
+              color: #111111;
+              border-radius: 50%;
+              font-size: 14px;
+            }
+          }
+        }
+      }
+    } // End
+
+    // START SCSS Banner_4
+    .Banner_4 {
+      background: #f9f9f9;
+      margin-top: 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      .B4R {
+        border-bottom: 1px solid rgb(223, 220, 220);
+        width: 100%;
+        padding: 35px 45px;
+      }
+      .IT1B4R {
+        display: flex;
+        border-bottom: #666666;
+        width: 257px;
+        height: 50px;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        color: #666666;
+        line-height: 2;
+      }
+    }
+
+    // Start CSS Banne_2
+    .Banner_5 {
+      position: relative;
+      margin: 20px 0;
+
+      img {
+        display: block;
+        width: 380px;
+        height: 404px;
+        border-radius: 5px;
+      }
+      .Content_Banner_5 {
+        position: absolute;
+        top: 55px;
+        left: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .Content_Inner_5 {
+          font-size: 16px;
+          color: #111111;
+          font-family: "Dosis", "sans-serif";
+          line-height: 1.2;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+    // End
+  }
+
+  /*Product right*/
+  .products_right {
+    width: 100vw;
+
+    .title1_products_right {
+      text-align: center;
+      margin-bottom: 50px;
+
+      h2 {
+        color: #222222;
+        font-family: "Dosis";
+        font-weight: 700;
+        margin: 0;
+        margin-top: 10px;
+        position: relative;
+        text-align: center;
+        margin: 15px 0;
+
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          width: 35%;
+          height: 1px;
+          background-color: #e1e1e1;
+        }
+
+        &::before {
+          left: 10px; /* Đường gạch bên trái */
+        }
+
+        &::after {
+          right: 10px; /* Đường gạch bên phải */
+        }
+      }
+    }
+
+    // Product list items
+    .List_Items {
+      display: flex;
+      width: 100%;
+      height: 760px;
+
+      .items {
+        display: flex;
+        flex-wrap: wrap;
+        border: 1px solid #d8d6d6;
+        border-radius: 2px;
+
+        .item {
+          width: calc(100% / 5);
+          box-sizing: border-box;
+          text-align: center;
+          padding: 10px 10px;
+          border-bottom: 1px solid #d8d6d6;
+          border-left: 1px solid #d8d6d6;
+          overflow: hidden;
+          position: relative;
+
+          &:hover {
+            box-shadow: 0 1px 1px rgba(41, 40, 40, 0.8),
+              0 2px 1px rgba(48, 43, 43, 0.3);
+            // padding: 2px;
+            transition: 0.4s;
+          }
+
+          img {
+            width: 200px;
+            height: 200px;
+
+            &:hover {
+              transform: scale(1.1);
+              transition: 0.6s;
+            }
+          }
+
+          h2 {
+            margin: 0;
+            font-size: 14px;
+            color: #888888;
+            font-family: "Dosis";
+            margin-bottom: 10px;
+          }
+
+          span {
+            display: block;
+            width: 100%;
+            font-size: 18px;
+            font-family: Dosis;
+            color: #222222;
+            font-weight: 600;
+            margin-bottom: 10px;
+          }
+
+          p {
+            color: #388e3c;
+            font-size: 16px;
+            font-family: "Dosis";
+            margin-bottom: 10px;
+            font-weight: bold;
+          }
+          .quantity_cart_items {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+
+            .quantity-wrap {
+              display: flex;
+              justify-content: center;
+              border: 1px solid #ccc;
+              overflow: hidden;
+              height: 36px;
+
+              button.btn {
+                width: 36px;
+                height: 36px;
+                border: none;
+                background-color: #f5f5f5;
+                font-size: 18px;
+                cursor: pointer;
+                transition: background-color 0.2s;
+              }
+
+              button.btn:hover {
+                background-color: #e0e0e0;
+              }
+
+              input.input_quantity {
+                width: 50px;
+                height: 36px;
+                border: none;
+                border-left: 1px solid #ccc;
+                border-right: 1px solid #ccc;
+                text-align: center;
+                font-size: 16px;
+              }
+            }
+
+            .Cart {
+              width: 30px;
+              height: 30px;
+              border: 1px solid #c4c1c1;
+              text-align: center;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border-radius: 3px;
+              color: white;
+              background-color: #96b416;
+
+              &:hover {
+                cursor: pointer;
+              }
+            }
+          }
+
+          .footer-product {
+            position: absolute;
+            top: 28%;
+            right: 0;
+            left: 0;
+            opacity: 0;
+            transform: scale(0.8);
+
+            ul {
+              padding: 5px 10px;
+              display: flex;
+              justify-content: center;
+              gap: 10px;
+              text-decoration: none;
+              // background: wheat;
+            }
+
+            li {
+              display: flex;
+              gap: 15px;
+              color: #d6d6d6;
+
+              a {
+                width: 35px;
+                height: 35px;
+                border: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 50%;
+                background-color: #f3eded;
+                color: #111111;
+                font-weight: 200;
+                font-size: 12px;
+
+                &:hover {
+                  background-color: rgb(226, 220, 220);
+                  color: rgb(8, 8, 8);
+                }
+              }
+            }
+          }
+          &:hover {
+            .footer-product {
+              opacity: 1;
+              transform: scale(1);
+              transition: 0.5s;
+            }
+          }
+        }
+      }
+    }
+
+    // banner_2
+    .banner_2 {
+      margin: 150px 0 80px 0;
+      text-align: center;
+      position: relative;
+
+      .img {
+        width: 100%;
+      }
+
+      .context_banner_2 {
+        position: absolute;
+
+        h3 {
+          position: absolute;
+          top: -300px;
+          width: 515px;
+          height: 84px;
+          font-size: 35px;
+          text-align: start;
+          left: 80px;
+          font-family: "Dosis";
+          font-weight: 600;
+          color: white;
+          margin: 0;
+          padding: 75px 0 70px 70px;
+        }
+
+        button.btn_banner_2 {
+          position: absolute;
+          top: -115px;
+          left: 155px;
+          width: 200px;
+          height: 40px;
+          background-color: #96b416;
+          border: none;
+          color: white;
+          border-radius: 50px;
+        }
+      }
+    }
+  }
+
+  // title 2
+  .title2_products_right {
+    text-align: center;
+    margin-bottom: 50px;
+
+    .headline {
+      position: relative;
+    }
+
+    h2 {
+      color: #222222;
+      font-family: "Dosis";
+      font-weight: 700;
+      margin: 0;
+      margin-top: 10px;
+      position: relative;
+      text-align: center;
+      margin: 15px 0;
+      text-transform: uppercase;
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 25%;
+        height: 1px;
+        background-color: #e1e1e1;
+      }
+
+      &::before {
+        left: 10px; /* Đường gạch bên trái */
+      }
+
+      &::after {
+        right: 10px; /* Đường gạch bên phải */
+      }
+    }
+  }
+
+  // menuItems_2
+  .List_Items_2 {
+    display: flex;
+    width: 100%;
+    // height: 760px;
+
+    .items {
+      display: flex;
+      flex-wrap: wrap;
+      border: 1px solid #d8d6d6;
+      border-radius: 2px;
+
+      .item {
+        width: calc(100% / 5);
+        box-sizing: border-box;
+        text-align: center;
+        padding: 10px 10px;
+        border-bottom: 1px solid #d8d6d6;
+        border-left: 1px solid #d8d6d6;
+        overflow: hidden;
+        position: relative;
+
+        &:hover {
+          box-shadow: 0 1px 1px rgba(41, 40, 40, 0.8),
+            0 2px 1px rgba(48, 43, 43, 0.3);
+          // padding: 2px;
+          transition: 0.4s;
+        }
+
+        img {
+          width: 200px;
+          height: 200px;
+
+          &:hover {
+            transform: scale(1.1);
+            transition: 0.6s;
+          }
+        }
+
+        h2 {
+          margin: 0;
+          font-size: 14px;
+          color: #888888;
+          font-family: "Dosis";
+          margin-bottom: 10px;
+        }
+
+        span {
+          display: block;
+          width: 100%;
+          font-size: 18px;
+          font-family: Dosis;
+          color: #222222;
+          font-weight: 600;
+          margin-bottom: 10px;
+        }
+
+        p {
+          color: #388e3c;
+          font-size: 16px;
+          font-family: "Dosis";
+          margin-bottom: 10px;
+          font-weight: bold;
+        }
+        .quantity_cart_items {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+
+            .quantity-wrap {
+              display: flex;
+              justify-content: center;
+              border: 1px solid #ccc;
+              overflow: hidden;
+              height: 36px;
+
+              button.btn {
+                width: 36px;
+                height: 36px;
+                border: none;
+                background-color: #f5f5f5;
+                font-size: 18px;
+                cursor: pointer;
+                transition: background-color 0.2s;
+              }
+
+              button.btn:hover {
+                background-color: #e0e0e0;
+              }
+
+              input.input_quantity {
+                width: 50px;
+                height: 36px;
+                border: none;
+                border-left: 1px solid #ccc;
+                border-right: 1px solid #ccc;
+                text-align: center;
+                font-size: 16px;
+              }
+            }
+          }
+        }
+
+          .Cart {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #c4c1c1;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 3px;
+            color: white;
+            background-color: #96b416;
+
+            &:hover {
+              cursor: pointer;
+            }
+          }
+        }
+
+        .footer-product {
+          position: absolute;
+          top: 28%;
+          right: 0;
+          left: 0;
+          opacity: 0;
+          transform: scale(0.8);
+
+          ul {
+            padding: 5px 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            // background: wheat;
+          }
+
+          li {
+            display: flex;
+            gap: 15px;
+            color: #d6d6d6;
+
+            a {
+              width: 35px;
+              height: 35px;
+              border: none;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border-radius: 50%;
+              background-color: #f3eded;
+              color: #111111;
+              font-weight: 200;
+              font-size: 12px;
+
+              &:hover {
+                background-color: rgb(226, 220, 220);
+                color: rgb(8, 8, 8);
+              }
+            }
+          }
+        }
+        &:hover {
+          .footer-product {
+            opacity: 1;
+            transform: scale(1);
+            transition: 0.5s;
+          }
+        }
+      }
+    }
+  
+
+  // CSS Products_Featured
+  .Products_Feature {
+    display: flex;
+    flex-direction: column;
+    margin: 60px 0 70px;
+    padding: 10px;
+    // border: 1px solid black;
+    .title {
+      text-align: center;
+
+      .headline {
+        position: relative;
+      }
+
+      h2 {
+        color: #222222;
+        font-family: "Dosis";
+        font-weight: 700;
+        margin: 0;
+        margin-top: 10px;
+        position: relative;
+        text-align: center;
+        margin: 15px 0;
+        text-transform: uppercase;
+
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          width: 35%;
+          height: 1px;
+          background-color: #e1e1e1;
+        }
+
+        &::before {
+          left: 10px;
+        }
+
+        &::after {
+          right: 10px;
+        }
+      }
+    }
+
+    .contents {
+      width: 100%;
+
+      .item {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 35px 15px 30px;
+
+        .item_Container {
+          width: calc(100% / 5.3);
+          padding: 35px 15px 30px;
+          border: 1px solid #d8d6d6;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          margin: 0 10px 0 0;
+          border-radius: 10px;
+
+          &:hover {
+            transition: 0.5s;
+            box-shadow: 5px 5px 8px #888888;
+          }
+
+          h4 {
+            font-size: 14px;
+            font-family: "Dosis";
+            margin-top: 15px;
+            text-transform: uppercase;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+  }
+
+  // Products NewPost
+  .Products_NewPost {
+    margin-bottom: 50px;
+  }
+  .title_newPost {
+    text-align: center;
+    margin-bottom: 20px;
+
+    .headline_newPost {
+      margin-top: 20px;
+      position: relative;
+    }
+
+    h2 {
+      color: #222222;
+      font-family: "Dosis";
+      font-weight: 700;
+      margin: 0;
+      margin-top: 10px;
+      position: relative;
+      text-align: center;
+      margin: 15px 0;
+      text-transform: uppercase;
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 38%;
+        height: 1px;
+        background-color: #e1e1e1;
+      }
+
+      &::before {
+        left: 10px; /* Đường gạch bên trái */
+      }
+
+      &::after {
+        right: 10px; /* Đường gạch bên phải */
+      }
+    }
+  }
+  .menuItems_newPost {
+    width: 100%;
+
+    .item {
+      display: flex;
+      flex-wrap: wrap;
+
+      .item_Container {
+        width: calc(100% / 3);
+        overflow: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        img {
+          width: 333px;
+          height: 209px;
+          border-radius: 4px;
+
+          &:hover {
+            transform: scale(1);
+            transition: 0.5s;
+          }
+        }
+
+        h4 {
+          font-size: 20px;
+          font-family: "Dosis";
+        }
+
+        span {
+          font-size: 16px;
+          font-family: "sans-serif";
+          color: #555555;
+          width: 334px;
+        }
+      }
+    }
+  }
+

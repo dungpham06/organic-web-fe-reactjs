@@ -1,0 +1,203 @@
+.Shop_Container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 10px;
+  margin-top: 120px;
+
+  .banner_shop {
+    position: relative;
+    margin-bottom: 50px;
+    margin-top: 50px;
+
+    img.banner_Shop {
+      width: 100%;
+      height: 250px;
+    }
+
+    .contents {
+      position: absolute;
+      top: 30%;
+      text-align: center;
+      left: 40%;
+
+      button.btn_banner_2 {
+        padding: 8px 5px;
+        width: 160px;
+        height: 40px;
+        border-radius: 50px;
+        border: none;
+        background: #96b416;
+        color: white;
+        font-size: 16px;
+
+        i {
+          width: 25px;
+          height: 25px;
+          border-radius: 50%;
+          padding: 3px 0 0 0;
+          text-align: center;
+          margin-left: 10px;
+          font-size: 18px;
+          background: white;
+          color: #111111;
+        }
+      }
+    }
+  }
+
+  .Category {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+
+    .Layout_Left {
+      width: 20vw;
+
+      img {
+        width: 350px;
+        border-radius: 5px;
+      }
+    }
+
+    .Layout_Right {
+      width: 80%;
+
+      .Container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 80vw;
+        margin: auto;
+        padding: 0 10px;
+
+        .items {
+          display: flex;
+          flex-wrap: wrap;
+          text-align: center;
+          justify-content: start;
+
+          .item {
+            width: calc(100% / 5);
+            box-sizing: border-box;
+            text-align: center;
+            padding: 10px 10px;
+            overflow: hidden;
+            border: 1px solid #d8d6d6;
+
+            img {
+              width: 200px;
+              height: 200px;
+
+              &:hover {
+                transform: scale(1.1);
+                transition: 0.6s;
+              }
+            }
+
+            h2 {
+              margin: 0;
+              font-size: 14px;
+              color: #888888;
+              font-family: "Dosis";
+              margin-bottom: 10px;
+            }
+
+            span {
+              display: block;
+              width: 100%;
+              font-size: 18px;
+              font-family: Dosis;
+              color: #222222;
+              font-weight: 600;
+              margin-bottom: 10px;
+            }
+
+            p {
+              color: #388e3c;
+              font-size: 16px;
+              font-family: "Dosis";
+              margin-bottom: 10px;
+              font-weight: bold;
+            }
+
+            .quantity_cart_items {
+              display: flex;
+              gap: 10px;
+              align-items: center;
+              justify-content: center;
+
+              .quantity-wrap {
+                display: flex;
+                justify-content: center;
+
+                button.btn {
+                  border: 1px solid #d8d6d6;
+                  width: 25px;
+                }
+
+                input.input_quantity {
+                  width: 30px;
+                  height: 30px;
+                  border: 1px solid #d8d6d6;
+                  text-align: center;
+                }
+              }
+
+              .Cart {
+                width: 30px;
+                height: 30px;
+                border: 1px solid #c4c1c1;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 3px;
+                color: white;
+                background-color: #96b416;
+
+                &:hover {
+                  cursor: pointer;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .Banner_1 {
+    position: relative;
+    margin-bottom: 20px;
+
+    img {
+      display: block;
+      width: 384px;
+      height: 448px;
+    }
+    .Content_Banner_1 {
+      position: absolute;
+      top: 55px;
+      left: 50px;
+
+      .Content_Inner {
+        font-size: 32px;
+        width: 295px;
+        height: 105px;
+        font-weight: 500;
+        color: #111111;
+        margin-bottom: 20px;
+        font-family: "Dosis", "sans-serif";
+        line-height: 1.2;
+
+        p {
+          font-size: 18px;
+          font-family: "Dosis", "sans-serif";
+          margin-top: 20px;
+          color: #96b416;
+        }
+      }
+    }
+  }
+}
